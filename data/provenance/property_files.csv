@@ -1,0 +1,6 @@
+prop,filename,target,unit,rows,sha256,source,release,glasspy_version,record_mapping
+Den,GA Den1.csv,Density293K,g/cm3,20537,8c7b92126662c3be93e01def8e35261aa793ef0022fddbd7a0de03b0d73988e7,SciGlass via GlassPy,unknown,unknown,unavailable
+You,GA You1.csv,YoungModulus,GPa,5522,3fa4236a211c9148be625018ac16fd1221ab0fe7ddbf29505e16e37148cef2f9,SciGlass via GlassPy,unknown,unknown,unavailable
+Tg,GA Tg1.csv,Tg,K,13535,b5d31daebbd1db41ec0e709559e7268bb87c138b511c98f1a648c0a611b4b7e3,SciGlass via GlassPy,unknown,unknown,unavailable
+Tl,GA Tl1.csv,Tl,K,14270,d782620bbdcb62eaa406e566daa5f06ac7730e09ac21715dba1f2e202b4dbebd,SciGlass via GlassPy,unknown,unknown,unavailable
+Tx,GA Tx1.csv,Tx,K,914,c5f27f040e5339c5dc1957db322d71ef0aefd06a45f40f837659688fb772629a,SciGlass via GlassPy,unknown,unknown,unavailable

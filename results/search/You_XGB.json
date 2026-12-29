@@ -1,0 +1,14 @@
+{
+  "colsample_bylevel": 0.8323392531782069,
+  "colsample_bytree": 0.6166476432376263,
+  "gamma": 0.4955168330305796,
+  "learning_rate": 0.030480550925699096,
+  "max_depth": 126,
+  "min_child_weight": 10,
+  "n_estimators": 1348,
+  "reg_alpha": 7.589741027999243,
+  "reg_lambda": 7.550415641748555,
+  "subsample": 0.8154649679344288,
+  "random_state": 42,
+  "n_jobs": 1
+}

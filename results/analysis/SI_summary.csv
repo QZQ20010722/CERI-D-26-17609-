@@ -1,0 +1,5 @@
+﻿system,export_rows,eligible,excluded_nonternary,exact_any,overlap_Tg,overlap_Tl,overlap_both,excluded_overlap,retained_rows,duplicates_removed,plotted,min_d_Tg,min_d_Tl,covered_060,covered_050,label_input,label_plotted,label_glass,label_negative,label_overlap,label_nonoverlap,strict_n,label_primary_n,unique_before_screen,unique_overlap,background_in_range,background_outside
+SAC,57877,3335,54542,884,668,749,209,1208,2127,277,1843,0.10801080108010908,0.10000700014998642,1551,1839,21,21,10,11,1,20,13,21,2368,518,1843,7
+SAM,48764,1065,47699,241,192,152,41,303,762,123,603,0.11000000000000298,0.12892265938375402,329,592,16,16,7,9,2,14,8,16,780,141,603,36
+SAL,18955,736,18219,244,241,156,84,313,423,84,335,0.12001200000000001,0.12000000000000455,9,296,13,13,6,7,1,12,8,13,508,169,335,4
+SAY,3029,341,2688,128,124,50,17,157,184,11,170,0.16651665166516239,0.1899999999999995,148,170,19,19,9,10,1,18,16,19,298,125,170,3

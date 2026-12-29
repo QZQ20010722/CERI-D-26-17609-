@@ -1,0 +1,6 @@
+﻿prop,model,learning_rate,boosting_rounds,schedule
+Den,GBM,0.0785492832332915,380,constant
+You,GBM,0.06523142654278158,290,constant
+Tg,XGB,0.016732428530705355,1436,constant
+Tl,XGB,0.037708596153680767,1459,constant
+Tx,GBM,0.021720702906807287,240,constant
